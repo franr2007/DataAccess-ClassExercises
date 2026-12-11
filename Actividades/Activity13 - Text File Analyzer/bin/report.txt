@@ -1,0 +1,7 @@
+TEXT FILE ANALYSIS
+Original message:
+aasdfasdfasdfHSAHDJASDJfasfasdferp�adf         asdfjkkasdfkasdf
+Total characters: 63
+Spaces: 9
+Vowels: 13
+Uppercase letters: 10
